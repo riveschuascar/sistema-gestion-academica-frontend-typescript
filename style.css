@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4; /* gris claro */
+    color: #222;
+    padding: 20px;
+}
+
+h2 {
+    color: #2e7d32; /* verde */
+    margin-bottom: 10px;
+}
+
+section {
+    background: white;
+    border: 1px solid #ddd;
+    border-left: 6px solid #2e7d32; /* verde */
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+form {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    color: #333;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: #2e7d32;
+}
+
+button {
+    background: #2e7d32; 
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1b5e20; 
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+thead {
+    background: #333; 
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background: #f0f0f0; 
+}
+
+tbody tr:hover {
+    background: #e0e0e0;
+}
+
+.error {
+    color: red;
+    font-size: 13px;
+}
