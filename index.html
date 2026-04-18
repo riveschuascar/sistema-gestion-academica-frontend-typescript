@@ -11,20 +11,6 @@
 <body>
     <section>
         <h2>Estudiantes</h2>
-        <form id="student-form">
-            <label>Nombre<input id="student-name" type="text" /></label>
-            <label>Correo<input id="student-email" type="email" /></label>
-            <label>Edad<input id="student-age" type="number" min="1" /></label>
-            <label>Carrera<input id="student-career" type="text" /></label>
-            <label>Estado<select id="student-status">
-                    <option value="">Seleccione</option>
-                    <option value="active">Activo</option>
-                    <option value="inactive">Inactivo</option>
-                </select></label>
-            <div id="student-error" class="error"></div>
-            <button type="submit">Agregar estudiante</button>
-        </form>
-
         <table>
             <thead>
                 <tr>
@@ -37,24 +23,11 @@
             </thead>
             <tbody id="students-table"></tbody>
         </table>
+        <button id="add-student-btn">Agregar</button>
     </section>
 
     <section>
         <h2>Cursos</h2>
-        <form id="course-form">
-            <label>Nombre<input id="course-name" type="text" /></label>
-            <label>Código<input id="course-code" type="text" /></label>
-            <label>Profesor<input id="course-professor" type="text" /></label>
-            <label>Capacidad máxima<input id="course-max-students" type="number" min="1" /></label>
-            <label>Estado<select id="course-state">
-                    <option value="">Seleccione</option>
-                    <option value="open">Abierto</option>
-                    <option value="closed">Cerrado</option>
-                </select></label>
-            <div id="course-error" class="error"></div>
-            <button type="submit">Agregar curso</button>
-        </form>
-
         <table>
             <thead>
                 <tr>
@@ -67,23 +40,11 @@
             </thead>
             <tbody id="courses-table"></tbody>
         </table>
+        <button id="add-course-btn">Agregar</button>
     </section>
 
     <section>
         <h2>Inscripciones</h2>
-        <form id="enrollment-form">
-            <label>Estudiante<select id="enrollment-student"></select></label>
-            <label>Curso<select id="enrollment-course"></select></label>
-            <label>Fecha<input id="enrollment-date" type="date" /></label>
-            <label>Estado<select id="enrollment-state">
-                    <option value="">Seleccione</option>
-                    <option value="enrolled">Inscrito</option>
-                    <option value="dropped">Retirado</option>
-                </select></label>
-            <div id="enrollment-error" class="error"></div>
-            <button type="submit">Agregar inscripción</button>
-        </form>
-
         <table>
             <thead>
                 <tr>
@@ -95,7 +56,17 @@
             </thead>
             <tbody id="enrollments-table"></tbody>
         </table>
+        <button id="add-enrollment-btn">Agregar</button>
     </section>
+
+    <!-- Modal -->
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-content">
+            <span id="modal-close" class="modal-close">&times;</span>
+            <h2 id="modal-title">Agregar Registro</h2>
+            <div id="form-container"></div>
+        </div>
+    </div>
 
     <script type="module" src="./dist/app.js"></script>
 </body>
