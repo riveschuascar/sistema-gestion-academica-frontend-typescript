@@ -3,7 +3,7 @@
 `node -v`
 
 # Instalar dependencias
-`npm run install`
+`npm install`
 
 # Compilar JavaScript desde TypeScript
 `npx tsc`
