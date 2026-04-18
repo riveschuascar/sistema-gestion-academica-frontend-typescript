@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión Académica</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.5;
+        }
+
+        section {
+            margin-bottom: 32px;
+            border: 1px solid #ccc;
+            padding: 16px;
+            border-radius: 8px;
+            background: #fafafa;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        form {
+            display: grid;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        label {
+            display: flex;
+            flex-direction: column;
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        button {
+            padding: 8px;
+            font-size: 1rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #f0f0f0;
+        }
+
+        .error {
+            color: #a00;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <h2>Estudiantes</h2>
+        <form id="student-form">
+            <label>Nombre<input id="student-name" type="text" /></label>
+            <label>Correo<input id="student-email" type="email" /></label>
+            <label>Edad<input id="student-age" type="number" min="1" /></label>
+            <label>Carrera<input id="student-career" type="text" /></label>
+            <label>Estado<select id="student-status">
+                    <option value="">Seleccione</option>
+                    <option value="active">Activo</option>
+                    <option value="inactive">Inactivo</option>
+                </select></label>
+            <div id="student-error" class="error"></div>
+            <button type="submit">Agregar estudiante</button>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Correo</th>
+                    <th>Carrera</th>
+                    <th>Edad</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="students-table"></tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Cursos</h2>
+        <form id="course-form">
+            <label>Nombre<input id="course-name" type="text" /></label>
+            <label>Código<input id="course-code" type="text" /></label>
+            <label>Profesor<input id="course-professor" type="text" /></label>
+            <label>Capacidad máxima<input id="course-max-students" type="number" min="1" /></label>
+            <label>Estado<select id="course-state">
+                    <option value="">Seleccione</option>
+                    <option value="open">Abierto</option>
+                    <option value="closed">Cerrado</option>
+                </select></label>
+            <div id="course-error" class="error"></div>
+            <button type="submit">Agregar curso</button>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Código</th>
+                    <th>Profesor</th>
+                    <th>Máx. alumnos</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="courses-table"></tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Inscripciones</h2>
+        <form id="enrollment-form">
+            <label>Estudiante<select id="enrollment-student"></select></label>
+            <label>Curso<select id="enrollment-course"></select></label>
+            <label>Fecha<input id="enrollment-date" type="date" /></label>
+            <label>Estado<select id="enrollment-state">
+                    <option value="">Seleccione</option>
+                    <option value="enrolled">Inscrito</option>
+                    <option value="dropped">Retirado</option>
+                </select></label>
+            <div id="enrollment-error" class="error"></div>
+            <button type="submit">Agregar inscripción</button>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Estudiante</th>
+                    <th>Curso</th>
+                    <th>Fecha</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="enrollments-table"></tbody>
+        </table>
+    </section>
+
+    <script type="module" src="./dist/app.js"></script>
+</body>
+
+</html>
